@@ -1,5 +1,7 @@
 # ShopEasy.in
 
+**Live Demo**: https://codewithprince20.github.io/ShopEasy.in/
+
 A modern, responsive e-commerce website built with HTML, CSS, and JavaScript. Features a clean dark-themed navigation, product sliders, categorized product cards, limited-time offers with countdown timer, and contact section.
 
 ## Features
@@ -78,6 +80,6 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-**Live Demo**: https://codewithprince20.github.io/ShopEasy.in/
+
 
 *To enable GitHub Pages: Go to Settings → Pages → Source: "Deploy from a branch" → Branch: "main" → Save*
