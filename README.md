@@ -78,4 +78,6 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-**Live Demo**: *Deploy to GitHub Pages, Netlify, or Vercel for a live URL*
+**Live Demo**: https://codewithprince20.github.io/ShopEasy.in/
+
+*To enable GitHub Pages: Go to Settings → Pages → Source: "Deploy from a branch" → Branch: "main" → Save*
