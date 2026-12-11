@@ -56,7 +56,7 @@ ShopEasy.in/
 
 ## Screenshots
 
-*Add screenshots here after deploying*
+![ShopEasy.in Homepage](screenshot.png)
 
 ## Customization
 
