@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy.in</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="icon/fontawesome-free-7.2.0-web (1)/fontawesome-free-7.2.0-web/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="logo"><img src="Images/logo.png" alt="logo"></div>
+        <div class="nav-link">
+            <ul class="home">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Product</a></li>
+                <li><a href="#">Offers</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+        <div class="search">
+            <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <div class="search-input">
+                <input type="text" placeholder="Your Everyday Shopping Store">
+            </div>
+        </div>
+        <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="login">
+            <i class="fa-solid fa-user"></i>
+            <h2>Login</h2>
+        </div>
+
+        <div class="cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <p>Cart(0)</p>
+        </div>
+    </nav>
+    <!-- Hero-section -->
+    <div class="hero">
+
+        <div class="slider">
+
+            <div class="slides">
+                <img src="Images/B-1.png" class="slide active" alt="Banner 1">
+                <img src="Images/B-2.png" class="slide" alt="Banner 2">
+                <img src="Images/B-3.png" class="slide" alt="Banner 3">
+                <img src="Images/B-4.png" class="slide" alt="Banner 4">
+            </div>
+
+            <!-- Previous Button -->
+            <button class="prev" onclick="changeSlide(-1)">
+                &#10094;
+            </button>
+
+            <!-- Next Button -->
+            <button class="next" onclick="changeSlide(1)">
+                &#10095;
+            </button>
+
+            <!-- Dots -->
+            <div class="dots">
+                <span class="dot active" onclick="currentSlide(0)"></span>
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+            </div>
+
+        </div>
+
+    </div>
+    <h2 class="latest">Latest Gadgets </h2>
+    <div class="cards">
+        <div class="card">
+            <div class="top"><img src="Images/c-1.webp" alt="card-img"></div>
+            <div class="bottom">
+                <h2>Apple MacBook pro 14-inch M6</h2>
+                <p>RAM 16GB / 24GB / 32GB <br>
+                    Storage 1TB / 2TB / 4TB SSD</p>
+                <p class="price">₹2,39,900</p>
+                <button type="submit">Buy Now</button>
+                <button type="submit">Add to Cart</button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="top"><img src="Images/c-2.webp" alt="card-img"></div>
+            <div class="bottom">
+                <h2>Noise Cluth HP-P01</h2>
+                <p>Gaming Headphone<br>
+                    24ms Latency | RGB | 40 hours playtime </p>
+                <p class="price">₹5,499</p>
+                <button type="submit">Buy Now</button>
+                <button type="submit">Add to Cart</button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="top"><img src="Images/c-3.jpg" alt="card-img"></div>
+            <div class="bottom">
+                <h2>iphone 18 Pro</h2>
+                <p>A20 Pro chip<br>
+                    48MP Macro Photography</p>
+                <p class="price">₹1,64,900</p>
+                <button type="submit">Buy Now</button>
+                <button type="submit">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+    <h2 class="fashion">Fashion </h2>
+    <div class="cards">
+        <div class="card">
+            <div class="top"><img src="Images/c-3.png" alt="card-img"></div>
+            <div class="bottom">
+                <h2>Men's Winter Jacket</h2>
+                <p>Navy Blue & Mustard Yellow<br>
+                    Available Sizes: S, M, L, XL, XXL</p>
+                <p class="price">₹2,499</p>
+                <button type="submit">Buy Now</button>
+                <button type="submit">Add to Cart</button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="top"><img src="Images/c-5.png" alt="card-img"></div>
+            <div class="bottom">
+                <h2>CAMPUS</h2>
+                <p>CAMP CLINT Men Lace-Up Sneakers<br>
+                    Size | 6,7 ,8 ,9,10 |</p>
+                <p class="price">₹1,275</p>
+                <button type="submit">Buy Now</button>
+                <button type="submit">Add to Cart</button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="top"><img src="Images/c-6.webp" alt="card-img"></div>
+            <div class="bottom">
+                <h2>Men Sunglasses</h2>
+                <p>UV Protected<br>
+                    Trendy Outdoor Eyewear</p>
+                <p class="price">₹999</p>
+                <button type="submit">Buy Now</button>
+                <button type="submit">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+    <h2 class="fashion">Vegetables & Fruits </h2>
+    <div class="cards">
+        <div class="card">
+            <div class="top"><img src="Images/c-7.jpg" alt="card-img"></div>
+            <div class="bottom">
+                <h2>Banana</h2>
+                <p>Delivery in 15 minutes<br>
+                    12 Pcs</p>
+                <p class="price">₹85</p>
+                <button type="submit">Buy Now</button>
+                <button type="submit">Add to Cart</button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="top"><img src="Images/c-8.png" alt="card-img"></div>
+            <div class="bottom">
+                <h2>Onion</h2>
+                <p>Delivery in 15 minutes<br>
+                    1 kg</p>
+                <p class="price">₹65</p>
+                <button type="submit">Buy Now</button>
+                <button type="submit">Add to Cart</button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="top"><img src="Images/c-9.png" alt="card-img"></div>
+            <div class="bottom">
+                <h2>Cauliflower (Phool Gobhi)</h2>
+                <p>Delivery in 15 minutes<br>
+                    1 kg</p>
+                <p class="price">₹86</p>
+                <button type="submit">Buy Now</button>
+                <button type="submit">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="offers">
+        <span class="offer-tag">🔥 LIMITED TIME OFFER</span>
+
+        <h3>Special Offer!</h3>
+
+        <p>Get 10% off on selected products.</p>
+
+        <h4>Offer Ends In:</h4>
+
+        <div class="countdown">
+            <div class="time-box">
+                <h2 id="days">00</h2>
+                <span>Days</span>
+            </div>
+
+            <div class="time-box">
+                <h2 id="hours">00</h2>
+                <span>Hours</span>
+            </div>
+
+            <div class="time-box">
+                <h2 id="minutes">00</h2>
+                <span>Minutes</span>
+            </div>
+
+            <div class="time-box">
+                <h2 id="seconds">00</h2>
+                <span>Seconds</span>
+            </div>
+        </div>
+
+        <button class="offer-btn">Shop Now</button>
+    </div>
+
+
+    <div class="contact">
+
+        <div class="contact-heading">
+            <div class="contact-icon">
+                <i class="fa-solid fa-headset"></i>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <span class="we">We're here to help you!</span>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="contact-info">
+
+            <div class="contact-item">
+                <div class="icon">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+
+                <div>
+                    <h4>Email Address</h4>
+                    <p>support@shopeasy.gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="icon">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+
+                <div>
+                    <h4>Phone Number</h4>
+                    <p>00000 00000</p>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="contact-btn">
+            <i class="fa-solid fa-message"></i>
+            Get in Touch
+        </button>
+
+    </div>
+
+    <footer>
+        <h3>ShopEasy</h3>
+        <p>Shop Smart. Live Better.</p>
+        <p>Your one-stop destination for quality products at amazing prices. Enjoy easy shopping, great deals and a
+            better shopping experience.</p>
+
+        <hr>
+        <div class="box">
+            <div class="b-1">
+                <ul>
+                    <li>Quick Links</li>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Offers</a></li>
+                    <li><a href="#">Product</a></li>
+                    <li>Information</li>
+                    <li>Privacy Policy</li>
+                    <li>Terms & Conditions</li>
+                    <li>FAQs</li>
+                </ul>
+            </div>
+            <div class="b-2">
+                <ul>
+                    <li>Customer Service</li>
+                    <li>My Account</li>
+                    <li>My Orders</li>
+                    <li>Shipping Policy</li>
+                    <li>Return & Refund</li>
+                    <li>Follow Us</li>
+                </ul>
+                <div class="insta">
+                    <ul>
+                        <li><i class="fa-brands fa-instagram"></i></li>
+                        <li><i class="fa-brands fa-facebook-f"></i></li>
+                        <li><i class="fa-brands fa-youtube"></i></li>
+                    </ul>
+                    <ul class="stay">
+                        <li>Stay connected with us!</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="footer">© 2026 ShopEasy. All Rights Reserved.</div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
